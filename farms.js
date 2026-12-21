@@ -14,7 +14,7 @@ bot.add_farm(-2995, 79, 9116, null, require("./florabis/potato"))
 
 bot.add_farm(-2908, 74, 8042, null, require("./aethia/vines"))
 
-bot.add_farm(-9651, 71, 2513, null, require("./karydia/carrot"))
+bot.add_farm(-9651, 70, 2513, null, require("./karydia/carrot"))
 bot.add_farm(-9527, 68, 2419, "Karydia Wheat", require("./karydia/wheat"))
 bot.add_farm(-8931, 107, 2381, "Karydia Jungle", require("./karydia/jungle"))
 bot.add_farm(-9525, 79, 2764, null, require("./karydia/oak"))
