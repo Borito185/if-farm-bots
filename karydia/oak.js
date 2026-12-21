@@ -1,4 +1,3 @@
-const bot = require("../bot");
 module.exports = function () {
     const bot = require("../bot")
     const do_tree = bot.action.complex.do_tree({
