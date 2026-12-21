@@ -6,5 +6,5 @@ module.exports = function () {
 
     bot.item.select(tool, 0)
 
-    bot.action.complex.do_field(124, bot.dir.SOUTH, 88, bot.dir.EAST, [crop], true)
+    bot.action.complex.do_field(126, bot.dir.SOUTH, 89, bot.dir.EAST, [crop], true)
 }
