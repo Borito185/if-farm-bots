@@ -31,7 +31,10 @@ module.exports = function () {
             do_tree(bot.dir.EAST, offset)
         }
 
-        bot.look.towards(bot.dir.WEST + 15, 50)
+        // clear leaves that would block the throw
+        bot.action.mine(bot.dir.NORTHWEST, 0, 400)
+
+        bot.look.towards(bot.dir.NORTHWEST, 60)
         bot.item.drop_all_of(bot.item.of("oak_log"))
         bot.item.drop_all_of(bot.item.of("apple"))
     }

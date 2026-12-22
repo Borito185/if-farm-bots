@@ -5,7 +5,7 @@ module.exports = function () {
         grow_time: 2000,
         sapling: bot.item.of("jungle_sapling"),
         tool: bot.item.of('diamond_axe'),
-        mine_time: 900
+        mine_time: 1000
     })
 
     let cols=15, rows=13, offset=5
